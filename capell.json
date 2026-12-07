@@ -64,6 +64,9 @@
             "class": "Capell\\WidgetLivePoll\\WidgetLivePollContribution"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": true,
         "settings": false,
